@@ -43,7 +43,7 @@ jobs:
             -instr-profile .build/debug/codecov/default.profdata \
             -format=lcov > coverage.lcov
       - name: Upload coverage
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           files: coverage.lcov
           flags: macos-xcode${{ matrix.xcode }}
@@ -106,7 +106,7 @@ jobs:
       - name: Install curl
         run: apt-get update -q && apt-get install -y -q curl
       - name: Upload coverage
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           files: coverage.lcov
           flags: linux-swift${{ matrix.swift }}
